@@ -100,20 +100,19 @@ export default function AppShell() {
           )}
 
           {/* Operator Navigation */}
-          {/* Operator Navigation */}
-{isOperator && (
-  <NavLink to="/permits" end className={linkClass}>
-    <ClipboardList size={18} />
-    Daily SAP Job Closures
-  </NavLink>
-)}
+          {isOperator && (
+            <NavLink to="/permits" end className={linkClass}>
+              <ClipboardList size={18} />
+              Daily SAP Job Closures
+            </NavLink>
+          )}
 
-{isOperator && (
-  <NavLink to="/permits/record" className={linkClass}>
-    <ClipboardList size={18} />
-    Record Signed Permit
-  </NavLink>
-)}
+          {isOperator && (
+            <NavLink to="/permits/record" className={linkClass}>
+              <ClipboardList size={18} />
+              Record Signed Permit
+            </NavLink>
+          )}
 
           {isOperator && (
             <NavLink to="/permits/unmatched" className={linkClass}>
@@ -129,7 +128,7 @@ export default function AppShell() {
             </NavLink>
           )}
 
-          {isOperator  && (
+          {isOperator && (
             <NavLink to="/permits/daily-register" className={linkClass}>
               <ClipboardList size={18} />
               Daily Permit Register
@@ -159,11 +158,11 @@ export default function AppShell() {
           )}
 
           {isAdmin && (
-  <NavLink to="/admin/companies" className={linkClass}>
-    <Building2 size={18} />
-    Company Management
-  </NavLink>
-)}
+            <NavLink to="/admin/companies" className={linkClass}>
+              <Building2 size={18} />
+              Company Management
+            </NavLink>
+          )}
         </div>
 
         <div className="hidden border-t border-white/10 p-5 lg:block">

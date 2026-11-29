@@ -10,7 +10,7 @@ import RegisterPage from "../pages/RegisterPage";
 import UnauthorizedPage from "../pages/UnauthorizedPage";
 import HomePage from "../pages/HomePage";
 
-const OverviewPage = lazy(() => import("../pages/OverviewPage"));
+
 const PermitTrackerPage = lazy(() => import("../pages/PermitTrackerPage"));
 const PermitRecordsPage = lazy(() => import("../pages/PermitRecordsPage"));
 const SafetyCheckPage = lazy(() => import("../pages/SafetyCheckPage"));
@@ -56,15 +56,12 @@ export default function AppRoutes() {
 
         <Route element={<ProtectedRoute />}>
           <Route element={<AppShell />}>
-            <Route element={<ProtectedRoute roles={["ADMIN"]} />}>
-              <Route path="/overview" element={<OverviewPage />} />
-            </Route>
 
             {/* Permit Tracker: Operator, SAP Personnel and Admin */}
             <Route
               element={
                 <ProtectedRoute
-                  roles={["ADMIN", "OPERATOR", "SAP_PERSONNEL"]}
+                  roles={["OPERATOR", "SAP_PERSONNEL"]}
                 />
               }
             >
