@@ -71,7 +71,10 @@ export default function HomePage() {
           {/* Safety Check */}
           <Link
             to="/login?section=safety"
-            className="group relative flex min-h-[290px] flex-col overflow-hidden rounded-2xl bg-gradient-to-br from-[#174D91] via-[#123C73] to-[#0B2850] p-5 text-white shadow-xl shadow-blue-950/15 transition duration-300 hover:-translate-y-1 hover:shadow-2xl focus:outline-none focus:ring-4 focus:ring-blue-300 sm:h-[clamp(230px,38vh,330px)] sm:min-h-0 sm:rounded-3xl sm:p-6 md:p-7"
+             className="group relative flex min-h-[290px] flex-col overflow-hidden rounded-2xl bg-gradient-to-br 
+             from-[#174D91] via-[#123C73] to-[#0B2850] p-5 text-white shadow-xl shadow-blue-950/15 
+             transition duration-300 hover:-translate-y-1 hover:shadow-2xl focus:outline-none focus:ring-4 
+             focus:ring-blue-300 sm:min-h-[320px] sm:rounded-3xl sm:p-6 md:min-h-[340px] md:p-7"
           >
             <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full border-[30px] border-white/[0.06] transition duration-500 group-hover:scale-110" />
 
@@ -114,7 +117,10 @@ export default function HomePage() {
           {/* Permit Tracker */}
           <Link
             to="/login?section=permits"
-            className="group relative flex min-h-[290px] flex-col overflow-hidden rounded-2xl bg-gradient-to-br from-[#078779] via-[#07685F] to-[#064B48] p-5 text-white shadow-xl shadow-emerald-950/15 transition duration-300 hover:-translate-y-1 hover:shadow-2xl focus:outline-none focus:ring-4 focus:ring-emerald-300 sm:h-[clamp(230px,38vh,330px)] sm:min-h-0 sm:rounded-3xl sm:p-6 md:p-7"
+            className="group relative flex min-h-[290px] flex-col overflow-hidden rounded-2xl bg-gradient-to-br
+             from-[#078779] via-[#07685F] to-[#064B48] p-5 text-white shadow-xl shadow-emerald-950/15
+              transition duration-300 hover:-translate-y-1 hover:shadow-2xl focus:outline-none focus:ring-4 
+              focus:ring-emerald-300 sm:min-h-[320px] sm:rounded-3xl sm:p-6 md:min-h-[340px] md:p-7"
           >
             <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full border-[30px] border-white/[0.06] transition duration-500 group-hover:scale-110" />
 
