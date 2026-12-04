@@ -137,7 +137,7 @@ export default function AppShell() {
 
           {/* SAP Personnel Navigation */}
           {isSapPersonnel && (
-            <NavLink to="/permits" className={linkClass}>
+            <NavLink to="/permits/record" className={linkClass}>
               <ClipboardList size={18} />
               Input Closed Job
             </NavLink>

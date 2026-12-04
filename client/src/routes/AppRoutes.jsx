@@ -57,36 +57,37 @@ export default function AppRoutes() {
         <Route element={<ProtectedRoute />}>
           <Route element={<AppShell />}>
 
-            {/* Permit Tracker: Operator, SAP Personnel and Admin */}
-            <Route
-              element={
-                <ProtectedRoute
-                  roles={["OPERATOR", "SAP_PERSONNEL"]}
-                />
-              }
-            >
-              <Route path="/permits" element={<DailySapClosuresPage />} />
-              <Route
-                path="/permits/record"
-                element={<PermitTrackerPage />}
-              />
-            </Route>
+           {/* Daily SAP Closures: Operator only */}
+<Route element={<ProtectedRoute roles={["OPERATOR"]} />}>
+  <Route path="/permits" element={<DailySapClosuresPage />} />
 
-            {/* Operator records */}
-            <Route element={<ProtectedRoute roles={["OPERATOR"]} />}>
-              <Route
-                path="/permits/unmatched"
-                element={<PermitRecordsPage kind="unmatched" />}
-              />
-              <Route
-                path="/permits/pending"
-                element={<PermitRecordsPage kind="pending" />}
-              />
-              <Route
-                path="/permits/daily-register"
-                element={<PermitDailyRegisterPage />}
-              />
-            </Route>
+  <Route
+    path="/permits/unmatched"
+    element={<PermitRecordsPage kind="unmatched" />}
+  />
+  <Route
+    path="/permits/pending"
+    element={<PermitRecordsPage kind="pending" />}
+  />
+  <Route
+    path="/permits/daily-register"
+    element={<PermitDailyRegisterPage />}
+  />
+</Route>
+
+{/* Record Signed Permit / Input Closed Job */}
+<Route
+  element={
+    <ProtectedRoute roles={["OPERATOR", "SAP_PERSONNEL"]} />
+  }
+>
+  <Route
+    path="/permits/record"
+    element={<PermitTrackerPage />}
+  />
+</Route>
+
+           
 
             {/* Safety Personnel */}
             <Route

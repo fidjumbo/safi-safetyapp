@@ -20,15 +20,18 @@ export default function LoginPage() {
       const { data } = await api.post("/auth/login", { ...form, section });
       setSession(data);
 
-      if (data.user.role === "SAFETY_PERSONNEL") {
-        navigate("/safety");
-      } else if (["OPERATOR", "SAP_PERSONNEL"].includes(data.user.role)) {
-        navigate("/permits");
-      } else if (data.user.role === "ADMIN") {
-        navigate("/admin/approvals");
-      } else {
-        navigate("/unauthorized");
-      }
+     if (data.user.role === "SAFETY_PERSONNEL") {
+  navigate("/safety");
+} else if (data.user.role === "OPERATOR") {
+  navigate("/permits");
+} else if (data.user.role === "SAP_PERSONNEL") {
+  navigate("/permits/record");
+} else if (data.user.role === "ADMIN") {
+  navigate("/admin/approvals");
+} else {
+  navigate("/unauthorized");
+}
+
     } catch (err) {
       setError(
         err.response?.data?.message ||
