@@ -165,7 +165,7 @@ export default function AppShell() {
           )}
         </div>
 
-        <div className="hidden border-t border-white/10 p-5 lg:block">
+        <div className="border-t border-white/10 p-5">
           <NavLink
             to="/profile"
             className="flex items-center gap-3 rounded-xl p-2 transition hover:bg-white/10"
@@ -190,9 +190,9 @@ export default function AppShell() {
               clearSession();
               navigate("/login");
             }}
-            className="mt-4 flex items-center gap-2 text-xs font-semibold text-slate-300 hover:text-white"
+            className="mt-4 flex w-full items-center gap-2 rounded-xl px-3 py-3 text-sm font-semibold text-red-300 transition hover:bg-white/10 hover:text-red-200"
           >
-            <LogOut size={15} />
+            <LogOut size={17} />
             Sign out
           </button>
         </div>
